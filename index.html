@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="ROCK.PAPER.SCISSORS">ROCK.PAPER.SCISSORS</h1>
+            <p class="subtitle">SIMULATION INITIATED...</p>
+        </header>
+
+        <main>
+            <div class="choices">
+                <button class="choice-btn" data-choice="rock">🪨 ROCK</button>
+                <button class="choice-btn" data-choice="paper">📄 PAPER</button>
+                <button class="choice-btn" data-choice="scissors">✂️ SCISSORS</button>
+            </div>
+
+            <div class="battle-arena hidden">
+                <div class="combatant">
+                    <h3>YOU</h3>
+                    <div id="user-choice-display" class="choice-display">?</div>
+                </div>
+                <div class="vs">VS</div>
+                <div class="combatant">
+                    <h3>SYSTEM</h3>
+                    <div id="computer-choice-display" class="choice-display">?</div>
+                </div>
+            </div>
+
+            <div class="result-container hidden">
+                <h2 id="result-status"></h2>
+                <p id="result-message" class="typewriter"></p>
+                <button id="reset-btn" class="cyber-btn hidden">REBOOT_SYSTEM()</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>SYSTEM_VERSION: 1.0.0 // STATUS: ONLINE</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
